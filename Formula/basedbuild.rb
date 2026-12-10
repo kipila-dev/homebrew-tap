@@ -9,12 +9,12 @@ class Basedbuild < Formula
 
   desc 'Build System for Design'
   homepage 'https://kipila.dev'
-  url 'https://files.pythonhosted.org/packages/83/6f/22c06132a2a170299ef5b14d011d26c356a731fb1e558ce49344c15520d6/basedbuild-0.3.0.tar.gz'
-  sha256 '3aea96d73683ef854048a9e982986afdc835a7ae4f0827f8f751552029673661'
+  url 'https://files.pythonhosted.org/packages/5c/93/b2d8606766828f7d0ec32bdc37659a7eb9f82c290db2376bcfd82bbb40d5/basedbuild-0.4.0.tar.gz'
+  sha256 '0bac25d85d99ee0e40d3d92b80bee434eebaa520eeaeaef1d8c1a3ef5ff8edab'
   license 'Apache-2.0'
 
   depends_on 'rust' => :build
-  depends_on 'python@3.13'
+  depends_on 'python@3.14'
 
   resource 'annotated-doc' do
     url 'https://files.pythonhosted.org/packages/5a/8e/38aa427ed5402449e226975b649c5dc73ccadfefeb95e6aecb8f8ea4b6b6/annotated_doc-0.0.5.tar.gz'
@@ -89,6 +89,11 @@ class Basedbuild < Formula
   resource 'basedbuild-tailwind' do
     url 'https://files.pythonhosted.org/packages/db/22/1564882cf72fd951962c9e5c8c3e88963cc06284facbdc5d2cde58774597/basedbuild_tailwind-1.0.2.tar.gz'
     sha256 'fdf7bbfbaf65132c4be84995321989f84dca6aeee3158437530a526f5fb2188f'
+  end
+
+  bottle do
+    root_url "https://github.com/kipila-dev/homebrew-tap/releases/download/basedbuild-v0.4.0"
+    sha256 cellar: :any, arm64_golden_gate: "c37f12238e7a8fdec0b512c6c8e251a687c2bbf483794b3973f806428ab91b45"
   end
 
   def install
